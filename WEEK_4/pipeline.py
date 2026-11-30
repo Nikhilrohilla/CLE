@@ -1,27 +1,8 @@
 from pyspark.sql import SparkSession
 
+from config import INPUT_PATH, QUARANTINE_PATH, OUTPUT_PATH
 from ingestion import read_taxi_csv
 from transformation import split_valid_and_rejected
-
-
-INPUT_PATH = (
-    "/Volumes/workspace/default/"
-    "yellow_taxi_volume/"
-    "yellow_tripdata_2016-01.csv"
-)
-
-QUARANTINE_PATH = (
-    "/Volumes/workspace/default/"
-    "yellow_taxi_volume/"
-    "quarantine/negative_records"
-)
-
-OUTPUT_PATH = (
-    "/Volumes/workspace/default/"
-    "yellow_taxi_volume/"
-    "yellow_taxi_clean"
-)
-
 
 def run_pipeline(spark: SparkSession) -> None:
     """Run the Yellow Taxi data pipeline."""
