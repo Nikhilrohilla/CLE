@@ -7,7 +7,7 @@ from pyspark.sql.types import DoubleType, StructField, StructType
 
 
 # Allow the test file to use the validation module from Task-1
-TASK_1_PATH = Path(__file__).resolve().parents[1] / "Task-1"
+TASK_1_PATH = Path(__file__).resolve().parents[2] / "Task-1"
 sys.path.insert(0, str(TASK_1_PATH))
 
 from validation import find_negative_records, validate_clean_data
