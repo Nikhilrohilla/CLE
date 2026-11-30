@@ -3,7 +3,6 @@ from pyspark.sql import functions as F
 
 from validation import FINANCIAL_COLUMNS
 
-
 def split_valid_and_rejected(
     df: DataFrame,
 ) -> tuple[DataFrame, DataFrame]:
