@@ -1,9 +1,7 @@
-from pyspark.sql import SparkSession
-
 from ingestion import read_taxi_csv
+from pyspark.sql import SparkSession
 from transformation import split_valid_and_rejected
 from validation import validate_clean_data
-
 
 INPUT_PATH = (
     "/Volumes/workspace/default/"
